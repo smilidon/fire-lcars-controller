@@ -9,3 +9,7 @@ The LCARS panel runs on the KFTT model with stock Fire OS 7.5.1 (Android 4.0.3).
 - **Camera and microphone:** The device reports both. The panel has local confirmation and separate send controls. Those code checks do not establish successful capture or transfer on this device.
 
 For the next hardware check, unlock normally, open Lights, and compare the visible labels and states with a fresh bridge reading before sending any light command.
+
+## Why the local panel was tested
+
+Of the three [researched candidates](compatibility.md), the local WebView panel reused House Remote and demonstrated live Chair readings on this Fire. The dedicated VNC viewer does not by itself provide the tablet camera or microphone. The reviewed WebView Kiosk release requires API 21; this Fire runs API 15. No two candidates have passed the same hardware acceptance checks, so there is no random deployment draw to report.
