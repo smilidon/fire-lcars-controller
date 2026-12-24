@@ -1,0 +1,11 @@
+# Kindle Fire HD 7 (2012): stock OS hardware results
+
+The LCARS panel runs on the KFTT model with stock Fire OS 7.5.1 (Android 4.0.3). No OS replacement was needed for these checks.
+
+- **Startup:** After a real reboot the system delivered the boot event and the panel activity resumed without a USB launch command. This did not replace Amazon Home or dismiss the lock screen.
+- **LAN readings:** The Chair screen displayed house load and grid import. The bridge logged six consecutive successful panel requests two seconds apart after native helper calls were serialized. That short run is not a long-term reliability test.
+- **Lights:** Browser tests cover state changes, stale readings and viewport sizes. A complete comparison of the Fire's Lights screen with the bridge and a reversible physical light test are still pending.
+- **USB display:** The installed panel requests that an already-lit display stay on while the panel is in the foreground on USB power. Pause and unplug transitions were tested in simulation, not by timing the physical screen.
+- **Camera and microphone:** The device reports both. The panel has local confirmation and separate send controls. Those code checks do not establish successful capture or transfer on this device.
+
+For the next hardware check, unlock normally, open Lights, and compare the visible labels and states with a fresh bridge reading before sending any light command.
